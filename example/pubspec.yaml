@@ -1,0 +1,21 @@
+name: tag_chip_selector_example
+description: Demonstrates how to use the tag_chip_selector plugin.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tag_chip_selector:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
